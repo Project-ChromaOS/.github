@@ -1,6 +1,10 @@
-# Project ChromaOS
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Project-ChromaOS/.github/main/profile/logo.png" width="144" alt="Project ChromaOS" />
+</p>
 
-**Bare-metal desktop operating systems on Android silicon.**
+<h1 align="center">Project ChromaOS</h1>
+
+<p align="center"><strong>Bare-metal desktop operating systems on Android silicon.</strong></p>
 
 Named after *chroma* (the etymological root of Chromium), **Project ChromaOS** decouples upstream desktop OS payloads from mobile SoC enablement — allowing unlocked Android tablets and phones to boot unmodified **FydeOS for VMware (ARM64)** builds and mainline Linux desktops natively on bare metal.
 
