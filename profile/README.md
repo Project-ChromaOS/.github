@@ -13,8 +13,8 @@ Named after *chroma* (the etymological root of Chromium), **Project ChromaOS** d
 Instead of rebuilding gigabytes of ChromiumOS userland from source for every single device, Project ChromaOS separates the stack into four portable layers:
 
 1. **Upstream OS Payload**: Official **FydeOS for VMware (ARM64)** `.vmdk` / `.ova` userland images (or mainline Linux rootfs), converted into a bare-metal disk image.
-2. **Unified Boot Layer ([`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) + Universal `initramfs`)**: Pre-boot Linux/UEFI environment with `systemd-boot` BLS entries and a command-line-driven `initramfs` supporting NTFS dual-boot (`win_data`), Android `userdata` (`ext4`/`f2fs`), and dedicated GPT partitions.
-3. **Near-Mainline SoC & GPU Layer**: Shared SoC kernel trees (`linux-sm8750`, etc.) and GPU userland overlays (Mesa Turnip / Freedreno / `minigbm`).
+2. **Unified Boot Layer (`UEFI` + Universal `initramfs`)**: Device UEFI firmware (such as [**`android_device_xiaomi_piano-uefi`**](https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi) `Mu-Silicium` + **Visor**, or standalone `systemd-boot` BLS) paired with a command-line-driven `initramfs` supporting NTFS dual-boot (`win_data`), Android `userdata` (`ext4`/`f2fs`), and dedicated GPT partitions.
+3. **Near-Mainline SoC & GPU Layer**: Shared SoC kernel trees (`linux-chromaos`, etc.) and GPU userland overlays (Mesa Turnip / Freedreno / `minigbm`).
 4. **Device Packages (`device-<vendor>-<codename>`)**: Declarative `device.yaml`, Device Trees, firmware manifests, ALSA UCM2 configs, and userspace hardware helpers.
 
 ## Repositories
@@ -23,7 +23,7 @@ Instead of rebuilding gigabytes of ChromiumOS userland from source for every sin
 | :--- | :--- |
 | [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS) | Universal bare-metal builder, dynamic binary/container patchers, `initramfs`, and SoC GPU layers |
 | [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | Native `pivot_root` + namespace Debian 13 Linux container daemon with automatic rootfs bootstrap |
-| [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | Pre-boot UEFI / Linux boot manager (`AuxiliaryOS` fork) |
+| [`android_device_xiaomi_piano-uefi`](https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi) | Reference UEFI (`Mu-Silicium` + `selector` + Visor boot manager) for Xiaomi Pad 8 Pro |
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline Linux kernel tree & layered SoC/device `.config` fragments |
 | [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | Reference bring-up for **Xiaomi Pad 8 Pro (`piano`)** |
 
