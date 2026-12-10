@@ -22,6 +22,7 @@ Instead of rebuilding gigabytes of ChromiumOS userland from source for every sin
 | Repository | Purpose |
 | :--- | :--- |
 | [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS) | Universal bare-metal builder, dynamic binary/container patchers, `initramfs`, and SoC GPU layers |
+| [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | Native `pivot_root` + namespace Debian 13 Linux container daemon with automatic rootfs bootstrap |
 | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | Pre-boot UEFI / Linux boot manager (`AuxiliaryOS` fork) |
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline Linux kernel tree & layered SoC/device `.config` fragments |
 | [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | Reference bring-up for **Xiaomi Pad 8 Pro (`piano`)** |
