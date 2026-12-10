@@ -28,6 +28,7 @@ Instead of rebuilding gigabytes of ChromiumOS userland from source for every sin
 | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | UEFI (`Mu-Silicium` + `selector` + Visor boot manager, from [`android_device_xiaomi_piano-uefi`](https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi)) |
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline Linux kernel tree & layered SoC/device `.config` fragments |
 | [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | Reference bring-up for **Xiaomi Pad 8 Pro (`piano`)** |
+| [`docs`](https://github.com/Project-ChromaOS/docs) | Architecture, multi-device porting handbook & troubleshooting (EN / 简体中文) |
 
 ## Reference Hardware
 
