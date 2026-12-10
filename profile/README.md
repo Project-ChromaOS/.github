@@ -21,7 +21,9 @@ Instead of rebuilding gigabytes of ChromiumOS userland from source for every sin
 
 | Repository | Purpose |
 | :--- | :--- |
+| [`build`](https://github.com/Project-ChromaOS/build) | Unified Armbian-style meta-builder (`compile.sh`) & Docker workspace orchestrating all repos |
 | [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS) | Universal bare-metal builder, dynamic binary/container patchers, `initramfs`, and SoC GPU layers |
+| [`firmware`](https://github.com/Project-ChromaOS/firmware) | Deduplicated shared wireless, SoC, and board `/lib/firmware` repository |
 | [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | Native `pivot_root` + namespace Debian 13 Linux container daemon with automatic rootfs bootstrap |
 | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | UEFI (`Mu-Silicium` + `selector` + Visor boot manager, from [`android_device_xiaomi_piano-uefi`](https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi)) |
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline Linux kernel tree & layered SoC/device `.config` fragments |
