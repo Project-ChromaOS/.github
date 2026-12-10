@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a bug in ChromaOS, cros-container, UEFI-ChromaOS, or a device package
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - ChromaOS (initramfs / builder / patchers)
+        - cros-container (Linux / Wayland / Xwayland bridge)
+        - UEFI-ChromaOS
+        - linux-chromaos (kernel / DTS)
+        - device-xiaomi-piano / other device repo
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & SoC
+      placeholder: e.g. Xiaomi Pad 8 Pro (piano / sm8750)
+    validations:
+      required: true
+  - type: dropdown
+    id: boot_mode
+    attributes:
+      label: Boot Mode
+      options:
+        - loopback (NTFS win_data / ext4 userdata)
+        - raw (dedicated GPT partition)
+        - N/A (runtime / cros-container bug)
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue, kernel/BLS command line, and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Output
+      description: Paste `dmesg`, `/var/log/messages`, `cros-containerd` logs, or `verify-image.py` output.
+      render: shell

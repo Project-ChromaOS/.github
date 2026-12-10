@@ -1,0 +1,40 @@
+name: New Device Port
+description: Propose or submit a new device-<vendor>-<codename> repository for Project ChromaOS
+title: "[Device]: "
+labels: ["device-port"]
+body:
+  - type: input
+    id: device_id
+    attributes:
+      label: Vendor & Codename
+      placeholder: e.g. oneplus / kebab, xiaomi / piano
+    validations:
+      required: true
+  - type: input
+    id: soc
+    attributes:
+      label: SoC & GPU Profile
+      placeholder: e.g. sm8750 / qcom-adreno, rk3588 / generic-drm
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Hardware Bring-up Status
+      description: Which subsystems currently work (Display/DRM, Touch, Wi-Fi, BT, Audio, USB-C, Sleep/Suspend)?
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Device Repository & Kernel Branch URL
+      placeholder: https://github.com/<user>/device-<vendor>-<codename>
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Verification Checklist
+      options:
+        - label: "`python3 tools/validate-device.py --strict-files` passes"
+          required: true
+        - label: "`tools/verify-image.py` passes on built release"
+        - label: No proprietary patched binaries committed (using `common/patchers.py`)
