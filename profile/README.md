@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Target-FydeOS%20%2F%20Mainline%20Linux-green?style=flat-square" alt="FydeOS and Mainline Linux" />
   <img src="https://img.shields.io/github/actions/workflow/status/Project-ChromaOS/ChromaOS/ci.yml?style=flat-square&label=ChromaOS%20CI" alt="ChromaOS CI" />
   <a href="https://github.com/Project-ChromaOS/docs"><img src="https://img.shields.io/badge/Docs-EN%20%2F%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-purple?style=flat-square" alt="Docs" /></a>
+  <img src="https://img.shields.io/badge/QQ%20Group-1092274657-12B7F5?style=flat-square" alt="QQ Group 1092274657" />
 </p>
 
 Named after *chroma* (the etymological root of Chromium), **Project ChromaOS** decouples upstream desktop OS payloads from mobile SoC enablement — turning an unmodified **FydeOS for VMware (ARM64)** disk image into a verifiable bare-metal release across unlocked ARM64 tablets and phones without rebuilding hundreds of gigabytes of ChromiumOS userland per device.
@@ -66,3 +67,7 @@ sudo ./compile.sh BOARD=xiaomi-piano TASK=verify
 - **Display & Touch**: Novatek NT36532 dual-DSI (`3200x2136` @ 144 Hz) + `nt36532e_thp` (`piano-touchd`)
 - **Connectivity & Audio**: WCN7860 Wi-Fi 7 (`ath12k_wifi7_pci`) / Bluetooth (`hci_uart`), ADSP + 4x Foursemi FS19xx UCM2
 - **Peripherals & Containers**: Nanosic WN8030 keyboard/pen dock, Iris VPU35, `cros-container` (Vulkan + Xwayland), and `ARC++` (`binderfs` + `vkms`)
+
+## Community
+
+- **QQ Group (交流群)**: `1092274657`
