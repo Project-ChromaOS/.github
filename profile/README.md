@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Arch-ARM64-blue?style=flat-square" alt="ARM64" />
   <img src="https://img.shields.io/badge/Target-FydeOS%20%2F%20Mainline%20Linux-green?style=flat-square" alt="FydeOS and Mainline Linux" />
   <img src="https://img.shields.io/github/actions/workflow/status/Project-ChromaOS/ChromaOS/ci.yml?style=flat-square&label=ChromaOS%20CI" alt="ChromaOS CI" />
+  <a href="https://code002.xyz"><img src="https://img.shields.io/badge/Website-code002.xyz-38bdf8?style=flat-square" alt="Website" /></a>
   <a href="https://github.com/Project-ChromaOS/docs"><img src="https://img.shields.io/badge/Docs-EN%20%2F%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-purple?style=flat-square" alt="Docs" /></a>
   <img src="https://img.shields.io/badge/QQ%20Group-1092274657-12B7F5?style=flat-square" alt="QQ Group 1092274657" />
 </p>
@@ -50,6 +51,7 @@ flowchart LR
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline Linux (`v7.4-rc6`) kernel tree, DTS files, layered `.config` fragments & `package-chroma.sh` | [![CI](https://github.com/Project-ChromaOS/linux-chromaos/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/linux-chromaos/actions/workflows/ci.yml) |
 | [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | Reference bring-up for **Xiaomi Pad 8 Pro (`piano`)** | [![CI](https://github.com/Project-ChromaOS/device-xiaomi-piano/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/device-xiaomi-piano/actions/workflows/ci.yml) |
 | [`docs`](https://github.com/Project-ChromaOS/docs) | Architecture, multi-device porting handbook & troubleshooting ([EN](https://github.com/Project-ChromaOS/docs/blob/main/README.md) / [简体中文](https://github.com/Project-ChromaOS/docs/blob/main/zh-CN/README.md)) | [![Docs](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml) |
+| [`website`](https://github.com/Project-ChromaOS/website) | Official project landing page hosted at [**`code002.xyz`**](https://code002.xyz) | [![Cloudflare Pages](https://img.shields.io/badge/Hosted-code002.xyz-F38020?style=flat-square)](https://code002.xyz) |
 
 ## Quick Start
 
@@ -70,4 +72,5 @@ sudo ./compile.sh BOARD=xiaomi-piano TASK=verify
 
 ## Community
 
+- **Website (官网)**: [https://code002.xyz](https://code002.xyz)
 - **QQ Group (交流群)**: `1092274657`
