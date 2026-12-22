@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/github/actions/workflow/status/Project-ChromaOS/ChromaOS/ci.yml?style=flat-square&label=ChromaOS%20CI" alt="ChromaOS CI" />
   <a href="https://code002.xyz"><img src="https://img.shields.io/badge/Website-code002.xyz-38bdf8?style=flat-square" alt="Website" /></a>
   <a href="https://github.com/Project-ChromaOS/docs"><img src="https://img.shields.io/badge/Docs-EN%20%2F%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-purple?style=flat-square" alt="Docs" /></a>
+  <a href="https://github.com/Project-ChromaOS/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="License: MITNC-1.0" /></a>
   <img src="https://img.shields.io/badge/QQ%20Group-1092274657-12B7F5?style=flat-square" alt="QQ Group 1092274657" />
 </p>
 
