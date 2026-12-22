@@ -71,6 +71,10 @@ sudo ./compile.sh BOARD=xiaomi-piano TASK=verify
 - **Connectivity & Audio**: WCN7860 Wi-Fi 7 (`ath12k_wifi7_pci`) / Bluetooth (`hci_uart`), ADSP + 4x Foursemi FS19xx UCM2
 - **Peripherals & Containers**: Nanosic WN8030 keyboard/pen dock, Iris VPU35, `cros-container` (Vulkan + Xwayland), and `ARC++` (`binderfs` + `vkms`)
 
+## Sponsors
+
+Special thanks to [**Jtti**](https://www.jtti.cc) for generously sponsoring the Hong Kong cloud server infrastructure powering Project ChromaOS's signed RPM/DNF package mirror ([`repo.code002.xyz`](https://repo.code002.xyz)).
+
 ## Community
 
 - **Website (官网)**: [https://code002.xyz](https://code002.xyz)
