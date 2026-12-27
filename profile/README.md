@@ -16,7 +16,7 @@
   <a href="https://code002.xyz"><img src="https://img.shields.io/badge/Website-code002.xyz-38bdf8?style=flat-square" alt="Website" /></a>
   <a href="https://code002.xyz/wiki/index.php/Devices"><img src="https://img.shields.io/badge/Devices-Wiki-6366f1?style=flat-square" alt="Devices Wiki" /></a>
   <a href="https://repo.code002.xyz"><img src="https://img.shields.io/badge/Mirror-repo.code002.xyz-0ea5e9?style=flat-square" alt="DNF Mirror" /></a>
-  <a href="https://github.com/Project-ChromaOS/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0%20%2F%20GPL--3.0-red?style=flat-square" alt="License" /></a>
+  <a href="https://github.com/Project-ChromaOS/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License: GPL-3.0" /></a>
   <img src="https://img.shields.io/badge/QQ%20Group-1092274657-12B7F5?style=flat-square" alt="QQ Group 1092274657" />
 </p>
 
