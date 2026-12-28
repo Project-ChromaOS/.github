@@ -12,7 +12,7 @@ body:
         - cros-container (Linux / Wayland / Xwayland bridge)
         - UEFI / Boot Manager (Visor / Mu-Silicium / systemd-boot)
         - linux-chromaos (kernel / DTS)
-        - device-xiaomi-piano / other device repo
+        - device_xiaomi / device_samsung / other device_<vendor> repo
     validations:
       required: true
   - type: input

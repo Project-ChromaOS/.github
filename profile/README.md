@@ -55,7 +55,8 @@ flowchart LR
 | [**Prism K2 Pro-600k**](https://huggingface.co/mycode002/Prism-K2-Pro-600K) | FP16 / PRSN v6 (GPL-3.0) | Flagship-quality True 2×2 Sub-Pixel HR neural SR weights (593K, 1.13 MB) |
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Linux `7.4-rc6` | Near-mainline ARM64 kernel tree, SM8750 / `piano` DTS, and layered `.config` fragments |
 | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | EDK2 / Visor | Non-destructive `Mu-Silicium` UEFI + key `selector` + Visor dual-boot manager |
-| [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | Device BSP | Reference bring-up for **Xiaomi Pad 8 Pro (`piano`)**, `piano-touchd`, `piano-perfd`, ALSA UCM2 |
+| [`device_xiaomi`](https://github.com/Project-ChromaOS/device_xiaomi) | Device BSP | Xiaomi device trees — reference bring-up for **Xiaomi Pad 8 Pro (`piano/`)**, `piano-touchd`, `piano-perfd`, ALSA UCM2 |
+| [`device_samsung`](https://github.com/Project-ChromaOS/device_samsung) | Device BSP | Samsung device trees (`<codename>/`, ready for community PRs such as `gts7fewifi/`) |
 | [`firmware`](https://github.com/Project-ChromaOS/firmware) | YAML / Python | Deduplicated shared wireless, SoC, and board `/lib/firmware` repository |
 | [`build`](https://github.com/Project-ChromaOS/build) & [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS) | Bash / Python / C | Multi-device portability builder, static `initramfs`, and runtime ELF/ARC++ patchers |
 | [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | Python / Shell | KVM-free `pivot_root` Debian 13 Linux container daemon with Vulkan & `xwayland-run` |

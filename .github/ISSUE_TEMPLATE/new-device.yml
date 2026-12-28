@@ -1,5 +1,5 @@
 name: New Device Port
-description: Propose or submit a new device-<vendor>-<codename> repository for Project ChromaOS
+description: Propose or submit a new device model under Project-ChromaOS/device_<vendor>/<codename>/
 title: "[Device]: "
 labels: ["device-port"]
 body:
@@ -24,11 +24,22 @@ body:
       description: Which subsystems currently work (Display/DRM, Touch, Wi-Fi, BT, Audio, USB-C, Sleep/Suspend)?
     validations:
       required: true
+  - type: dropdown
+    id: vendor_repo_exists
+    attributes:
+      label: Vendor Repository Status
+      description: Device trees live in per-vendor repos (`Project-ChromaOS/device_<vendor>/<codename>/`, e.g. `device_xiaomi/piano/`, `device_samsung/gts7fewifi/`).
+      options:
+        - Existing vendor repo (I will open a PR adding <codename>/)
+        - New vendor (please create Project-ChromaOS/device_<vendor>)
+    validations:
+      required: true
   - type: input
     id: repo_url
     attributes:
-      label: Device Repository & Kernel Branch URL
-      placeholder: https://github.com/<user>/device-<vendor>-<codename>
+      label: Device Repository / Fork & Kernel Branch URL
+      description: Link to your fork/branch containing `<codename>/` (or legacy single-device tree) and kernel branch.
+      placeholder: https://github.com/<user>/device_<vendor> (subdir <codename>/)
   - type: checkboxes
     id: checklist
     attributes:
